@@ -1,1 +1,1 @@
-http://vip-comp911.ru/soft/yamarket_vip-comp911.ru.zip
+https://github.com/yandex-money/yandex-money-cms-prestashop
